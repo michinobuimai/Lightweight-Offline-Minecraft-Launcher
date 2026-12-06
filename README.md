@@ -15,7 +15,7 @@ A lightweight, single-file Windows launcher script for Minecraft Java Edition wr
 
 1. Place the script either in an empty folder (e.g., `C:\Games\Minecraft\LaunchMC.bat`) for a fresh portable setup, **or directly inside an existing `.minecraft` folder** (e.g., `%APPDATA%\.minecraft\LaunchMC.bat`) to reuse your existing game files, saves, and settings.
    > **Note:** Make sure the file extension is `.bat` (not `.txt`) so Windows executes it properly.
-2. Double-click `LaunchMC.bat` or it's shortcut or run it from a terminal.
+2. Double-click `LaunchMC.bat` or its shortcut or run it from a terminal.
 3. If starting from an empty folder, the script will create `versions/`, `libraries/`, `assets/`, and (if needed) `runtime/` in the same directory and start the game. If placed in an existing `.minecraft` folder, it will automatically detect and verify existing files and only download what's missing.
 
 ### Command-Line Overrides
