@@ -4,15 +4,6 @@ A lightweight, single-file Windows launcher script for Minecraft Java Edition wr
 
 > **Disclaimer:** This is an independent, unofficial utility script and is not affiliated with, endorsed by, or associated with Mojang Studios or Microsoft. All game files and Java runtimes are downloaded directly from official Mojang and Eclipse Adoptium endpoints at runtime.
 
-## Features
-
-* **Single-File Portable Setup:** Runs directly from any folder (`LaunchMC.bat`) with no external dependencies or installer required—and can also be dropped straight into an existing `.minecraft` directory to reuse existing versions, assets, libraries, worlds, and resource packs.
-* **Automatic Version Resolution:** Supports launching the latest `release`, latest `snapshot`, a specific version (e.g., `1.21.4`), or offline `local` versions already cached on disk.
-* **Fast Parallel Downloads & Verification:** Multi-threaded HTTP downloader with streaming SHA-1 hash verification for client JARs, libraries, native DLLs, and game assets.
-* **Automatic Portable JRE Provisioning:** Detects installed Java runtimes (`.\runtime`, `JAVA_HOME`, standard vendor directories, or `PATH`) and automatically downloads the required Eclipse Temurin JRE from the Adoptium API if a compatible version isn't found.
-* **Launch Caching:** Caches classpath (`cp.cache`), metadata (`meta.cache`), and parsed argument templates (`args.cache.json`) for fast subsequent launches.
-* **Multi-Instance Support:** Uses a named mutex and process inspection to detect already-running instances in the same directory, automatically incrementing usernames (`Player`, `Player2`, `Player3`, ...) and lowering process priority for background instances.
-* **Configurable Console Behavior:** Choose between live console log streaming or auto-closing the terminal once the game window initializes.
 
 ## Requirements
 
