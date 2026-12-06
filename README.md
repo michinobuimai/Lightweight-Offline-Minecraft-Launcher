@@ -4,7 +4,7 @@ A lightweight, single-file Windows launcher script for Minecraft Java Edition wr
 
 > \*\*Disclaimer:\*\* This is an independent, unofficial utility script and is not affiliated with, endorsed by, or associated with Mojang Studios or Microsoft. All game files and Java runtimes are downloaded directly from official Mojang and Eclipse Adoptium endpoints at runtime.
 
-\---
+
 
 ## Features
 
@@ -16,7 +16,7 @@ A lightweight, single-file Windows launcher script for Minecraft Java Edition wr
 * **Multi-Instance Support:** Uses a named mutex and process inspection to detect already-running instances in the same directory, automatically incrementing usernames (`Player`, `Player2`, `Player3`, ...) and lowering process priority for background instances.
 * **Configurable Console Behavior:** Choose between live console log streaming or auto-closing the terminal once the game window initializes.
 
-\---
+
 
 ## Requirements
 
@@ -24,7 +24,7 @@ A lightweight, single-file Windows launcher script for Minecraft Java Edition wr
 * **PowerShell:** Windows PowerShell 5.1+ (built into Windows)
 * **Internet Connection:** Required on first run to fetch version manifests, game files, and Java (optional afterward when using `local` mode)
 
-\---
+
 
 ## Quick Start
 
@@ -51,7 +51,7 @@ LaunchMC.bat 1.21.4 Alex
 LaunchMC.bat local
 ```
 
-\---
+
 
 ## Configuration
 
@@ -71,13 +71,13 @@ Open `LaunchMC.bat` in any text editor and adjust the variables at the top of th
 |`$logRetentionDay`|`7`|Automatically deletes `launcher-\*.log` files older than this many days.|
 |`$jvmExtra`|`@()`|Array of additional JVM flags (e.g., `@("-XX:+UseG1GC")`).|
 
-\---
+
 
 ## Authentication Note
 
 This script launches Minecraft in **offline / local mode** (`user\_type = legacy` with a placeholder UUID `00000000-0000-0000-0000-000000000000`) and does **not** perform Microsoft / Minecraft account authentication. As a result, it is intended for local single-player testing, development, or offline LAN play—you will not be able to join multiplayer servers that enforce `online-mode=true`.
 
-\---
+
 
 ## Recommended `.gitignore`
 
